@@ -1,6 +1,10 @@
 # 【Android】北京工业大学（BJUT）校园网助手
 
-图片加载慢可以转到 [博客](https://zwhyzzz.top/bjut-net-new/)
+本人已毕业，没法再维护了
+
+最后一个版本下载地址：
+
+https://wwbsw.lanzoub.com/iRAcJ4d2lw3g
 
 ## ✨ 关于APP
 
@@ -76,7 +80,7 @@ ps：仅第一次使用需要手动输入，此后会保存上一次的输入记
 
 ## 下载链接
 
-https://wwuw.lanzouj.com/i4n4C16g6yqf
+https://wwbsw.lanzoub.com/iRAcJ4d2lw3g
 
 ---
 
