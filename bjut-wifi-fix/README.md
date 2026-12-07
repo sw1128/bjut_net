@@ -2,6 +2,8 @@
 
 本目录提供校园网认证和计费自服务的适配源码。构建以原版 3.8（版本号 38）APK 为输入，通过 Apktool 更新入口和资源，再加入本目录的 Java、JavaScript 代码。脚本会校验输入 APK 的 SHA-256。也可使用校验通过的 3.8-wifi.6 作为本地升级构建的输入。
 
+请从[上游 README 的下载链接](https://wwbsw.lanzoub.com/iRAcJ4d2lw3g)获取 `bjut_net_v3.8.apk`。发布包的 SHA-256 为 `24119D90ED67BD2E3A1C40FF7AD0CE5629AB49769962E88EDAC204ABD77E615B`。
+
 在 Windows PowerShell 7 中运行以下命令。工具目录需要包含 `apktool.jar`、`android.jar`、以 `zulu` 开头的 JDK 17 目录及 `android-15` 下的 Android 构建工具（D8、zipalign、apksigner 和 aapt）。
 
 ```powershell

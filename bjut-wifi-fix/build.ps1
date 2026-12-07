@@ -7,9 +7,10 @@ param(
 $ErrorActionPreference='Stop'
 $PSNativeCommandUseErrorActionPreference=$true
 $baseHash = (Get-FileHash -LiteralPath $OriginalApk).Hash
+$official38Hash = '24119D90ED67BD2E3A1C40FF7AD0CE5629AB49769962E88EDAC204ABD77E615B'
 $fromWifi6 = $baseHash -eq 'C71AE3DF266DCA661047967E6C35AF2E6965E3729DD519B9653094FC5A559B8A'
-if (!$fromWifi6 -and $baseHash -ne '100174645349D71064BA6F3D780FBDFE93B77863B105CAE77D65BAA4CE8B5C10') {
-    throw 'Expected the original 3.8 (38) APK or the verified 3.8-wifi.6 APK.'
+if (!$fromWifi6 -and $baseHash -ne $official38Hash) {
+    throw "Expected the original 3.8 (38) APK linked in the upstream README (SHA-256: $official38Hash) or the verified 3.8-wifi.6 APK. Actual SHA-256: $baseHash."
 }
 $jdk=(Get-ChildItem -LiteralPath $ToolsDir -Directory -Filter 'zulu*'|Select-Object -First 1).FullName
 $env:JAVA_HOME=$jdk
